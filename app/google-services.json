@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "916140932388",
+    "project_id": "pr20-ca701",
+    "storage_bucket": "pr20-ca701.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:916140932388:android:e9aa3b33f4ee6d8b5747b1",
+        "android_client_info": {
+          "package_name": "com.example.pr20greshnaykovpr_23102"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1UdB2KEEHRaHQ06Q9zVTJIgs-wSjtrGc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
